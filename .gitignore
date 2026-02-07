@@ -1,0 +1,19 @@
+# env
+.env
+.env.*
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Node
+node_modules/
+
+# Python
+.venv/
+__pycache__/
+
+# Terraform
+.terraform/
+*.tfstate*
